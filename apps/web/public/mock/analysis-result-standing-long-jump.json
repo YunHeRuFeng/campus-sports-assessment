@@ -1,0 +1,258 @@
+{
+  "id": "result-standing-long-jump-demo",
+  "session": {
+    "id": "session-standing-long-jump-demo",
+    "student": {
+      "id": "student-a024",
+      "student_no": "A024",
+      "name": "学生 A024"
+    },
+    "sport": {
+      "code": "standing_long_jump",
+      "name": "立定跳远"
+    }
+  },
+  "video": {
+    "id": "video-standing-long-jump-demo",
+    "url": "/api/v1/videos/video-standing-long-jump-demo/file",
+    "annotated_url": "/api/v1/videos/video-standing-long-jump-demo/annotated-file",
+    "duration_ms": 12900,
+    "fps": 30,
+    "width": 1280,
+    "height": 720
+  },
+  "score": {
+    "total": 76,
+    "grade": "B",
+    "summary": "动作完成良好，主要问题为摆臂与下肢蹬伸时序不同步，落地缓冲不足，稳定结束阶段存在后坐趋势。"
+  },
+  "key_frames": {
+    "preparation_lowest": 42,
+    "takeoff": 58,
+    "flight_peak": 73,
+    "landing": 91,
+    "stabilized": 116
+  },
+  "phases": [
+    {
+      "code": "preparation",
+      "name": "起跳准备",
+      "start_frame": 0,
+      "end_frame": 42,
+      "start_time_ms": 0,
+      "end_time_ms": 1400,
+      "confidence": 0.88
+    },
+    {
+      "code": "takeoff_push",
+      "name": "摆臂蹬伸",
+      "start_frame": 43,
+      "end_frame": 58,
+      "start_time_ms": 1433,
+      "end_time_ms": 1933,
+      "confidence": 0.91
+    },
+    {
+      "code": "flight",
+      "name": "腾空",
+      "start_frame": 59,
+      "end_frame": 88,
+      "start_time_ms": 1967,
+      "end_time_ms": 2933,
+      "confidence": 0.86
+    },
+    {
+      "code": "landing_buffer",
+      "name": "落地缓冲",
+      "start_frame": 89,
+      "end_frame": 100,
+      "start_time_ms": 2967,
+      "end_time_ms": 3333,
+      "confidence": 0.84
+    },
+    {
+      "code": "stabilized",
+      "name": "稳定结束",
+      "start_frame": 101,
+      "end_frame": 116,
+      "start_time_ms": 3367,
+      "end_time_ms": 3867,
+      "confidence": 0.8
+    }
+  ],
+  "metrics": [
+    {
+      "code": "preparation_knee_angle",
+      "name": "起跳准备膝角",
+      "value": 96,
+      "unit": "deg",
+      "level": "ok",
+      "description": "下蹲准备较充分，重心下降幅度满足动作准备要求",
+      "series": [
+        { "frame": 0, "time_ms": 0, "value": 152 },
+        { "frame": 18, "time_ms": 600, "value": 124 },
+        { "frame": 42, "time_ms": 1400, "value": 96 },
+        { "frame": 58, "time_ms": 1933, "value": 164 },
+        { "frame": 91, "time_ms": 3033, "value": 142 },
+        { "frame": 116, "time_ms": 3867, "value": 118 }
+      ]
+    },
+    {
+      "code": "hip_extension_angle",
+      "name": "髋关节伸展角",
+      "value": 154,
+      "unit": "deg",
+      "level": "warning",
+      "description": "蹬伸阶段髋关节打开略慢，影响腾空初速度",
+      "series": [
+        { "frame": 0, "time_ms": 0, "value": 118 },
+        { "frame": 18, "time_ms": 600, "value": 102 },
+        { "frame": 42, "time_ms": 1400, "value": 91 },
+        { "frame": 58, "time_ms": 1933, "value": 154 },
+        { "frame": 73, "time_ms": 2433, "value": 146 },
+        { "frame": 91, "time_ms": 3033, "value": 121 }
+      ]
+    },
+    {
+      "code": "trunk_forward_angle",
+      "name": "躯干前倾角",
+      "value": 18,
+      "unit": "deg",
+      "level": "ok",
+      "description": "起跳和腾空阶段躯干控制稳定，未出现明显后仰",
+      "series": [
+        { "frame": 0, "time_ms": 0, "value": 8 },
+        { "frame": 18, "time_ms": 600, "value": 14 },
+        { "frame": 42, "time_ms": 1400, "value": 22 },
+        { "frame": 58, "time_ms": 1933, "value": 18 },
+        { "frame": 73, "time_ms": 2433, "value": 12 },
+        { "frame": 91, "time_ms": 3033, "value": 16 }
+      ]
+    },
+    {
+      "code": "arm_swing_timing",
+      "name": "摆臂蹬伸时序差",
+      "value": 170,
+      "unit": "ms",
+      "level": "warning",
+      "description": "上肢摆臂峰值晚于下肢蹬伸峰值，协同发力不足",
+      "series": [
+        { "frame": 18, "time_ms": 600, "value": 80 },
+        { "frame": 42, "time_ms": 1400, "value": 135 },
+        { "frame": 58, "time_ms": 1933, "value": 170 },
+        { "frame": 73, "time_ms": 2433, "value": 150 },
+        { "frame": 91, "time_ms": 3033, "value": 120 }
+      ]
+    },
+    {
+      "code": "landing_knee_angle",
+      "name": "落地膝关节角",
+      "value": 142,
+      "unit": "deg",
+      "level": "risk",
+      "description": "落地瞬间膝角偏大，缓冲不足",
+      "series": [
+        { "frame": 73, "time_ms": 2433, "value": 126 },
+        { "frame": 88, "time_ms": 2933, "value": 135 },
+        { "frame": 91, "time_ms": 3033, "value": 142 },
+        { "frame": 100, "time_ms": 3333, "value": 132 },
+        { "frame": 116, "time_ms": 3867, "value": 118 }
+      ]
+    },
+    {
+      "code": "landing_stability",
+      "name": "落地稳定性偏移",
+      "value": 12,
+      "unit": "cm",
+      "level": "warning",
+      "description": "落地后重心向后偏移，存在后坐和二次调整",
+      "series": [
+        { "frame": 88, "time_ms": 2933, "value": 4 },
+        { "frame": 91, "time_ms": 3033, "value": 8 },
+        { "frame": 100, "time_ms": 3333, "value": 12 },
+        { "frame": 116, "time_ms": 3867, "value": 10 }
+      ]
+    }
+  ],
+  "score_items": [
+    {
+      "code": "preparation_depth",
+      "name": "起跳准备深度",
+      "score": 17,
+      "max_score": 20,
+      "level": "ok",
+      "reason": "膝髋屈曲充分，准备姿态较稳定",
+      "related_metric_code": "preparation_knee_angle",
+      "related_phase_code": "preparation"
+    },
+    {
+      "code": "arm_swing_coordination",
+      "name": "摆臂蹬伸协同",
+      "score": 14,
+      "max_score": 20,
+      "level": "warning",
+      "reason": "摆臂峰值晚于蹬伸峰值，影响向前上方发力",
+      "related_metric_code": "arm_swing_timing",
+      "related_phase_code": "takeoff_push"
+    },
+    {
+      "code": "flight_posture",
+      "name": "腾空姿态控制",
+      "score": 17,
+      "max_score": 20,
+      "level": "ok",
+      "reason": "腾空阶段躯干姿态平稳，未出现明显后仰",
+      "related_metric_code": "trunk_forward_angle",
+      "related_phase_code": "flight"
+    },
+    {
+      "code": "landing_buffer",
+      "name": "落地缓冲",
+      "score": 10,
+      "max_score": 20,
+      "level": "risk",
+      "reason": "落地瞬间膝关节角度过大，主动屈膝缓冲不足",
+      "related_metric_code": "landing_knee_angle",
+      "related_phase_code": "landing_buffer"
+    },
+    {
+      "code": "landing_stability",
+      "name": "稳定结束",
+      "score": 18,
+      "max_score": 20,
+      "level": "warning",
+      "reason": "落地后重心略向后移，需要减少二次调整",
+      "related_metric_code": "landing_stability",
+      "related_phase_code": "stabilized"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "feedback-landing-buffer",
+      "severity": "risk",
+      "title": "落地缓冲不足",
+      "body": "落地时主动屈膝、髋膝踝依次缓冲，双脚触地后保持重心向前，避免接近伸直触地。",
+      "related_metric_code": "landing_knee_angle",
+      "related_phase_code": "landing_buffer",
+      "teacher_edited": false
+    },
+    {
+      "id": "feedback-arm-swing",
+      "severity": "warning",
+      "title": "摆臂与蹬伸时序需同步",
+      "body": "练习原地摆臂蹬伸配合，提示学生在双臂快速向前上摆的同时完成髋膝踝蹬伸。",
+      "related_metric_code": "arm_swing_timing",
+      "related_phase_code": "takeoff_push",
+      "teacher_edited": false
+    },
+    {
+      "id": "feedback-stability",
+      "severity": "warning",
+      "title": "稳定结束阶段减少后坐",
+      "body": "落地后双臂前伸保持平衡，脚跟触地后迅速屈膝降低重心，完成 2 秒稳定停留。",
+      "related_metric_code": "landing_stability",
+      "related_phase_code": "stabilized",
+      "teacher_edited": false
+    }
+  ]
+}

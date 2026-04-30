@@ -1,0 +1,19 @@
+{
+  "video": {
+    "id": "video-standing-long-jump-demo",
+    "original_filename": "jump-a024-week5.mp4",
+    "duration_ms": 12900,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frame_count": 387
+  },
+  "task": {
+    "id": "task-standing-long-jump-demo",
+    "status": "processing",
+    "progress": 45,
+    "error_code": null,
+    "error_message": null,
+    "result_id": null
+  }
+}

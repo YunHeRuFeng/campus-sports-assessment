@@ -1,0 +1,23 @@
+[
+  {
+    "id": "class-8-3",
+    "name": "八年级 3 班",
+    "grade": "八年级",
+    "school_year": "2025-2026",
+    "student_count": 42
+  },
+  {
+    "id": "class-8-4",
+    "name": "八年级 4 班",
+    "grade": "八年级",
+    "school_year": "2025-2026",
+    "student_count": 39
+  },
+  {
+    "id": "class-7-2",
+    "name": "七年级 2 班",
+    "grade": "七年级",
+    "school_year": "2025-2026",
+    "student_count": 45
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "class_id": "class-8-3",
+    "students": [
+      {
+        "id": "student-a024",
+        "student_no": "A024",
+        "name": "学生 A024",
+        "gender": "unknown",
+        "height_cm": 168,
+        "weight_kg": 55,
+        "latest_score": 76,
+        "latest_grade": "B"
+      },
+      {
+        "id": "student-a018",
+        "student_no": "A018",
+        "name": "学生 A018",
+        "gender": "unknown",
+        "height_cm": 164,
+        "weight_kg": 52,
+        "latest_score": 84,
+        "latest_grade": "A"
+      },
+      {
+        "id": "student-a031",
+        "student_no": "A031",
+        "name": "学生 A031",
+        "gender": "unknown",
+        "height_cm": 171,
+        "weight_kg": 60,
+        "latest_score": 69,
+        "latest_grade": "C"
+      },
+      {
+        "id": "student-a036",
+        "student_no": "A036",
+        "name": "学生 A036",
+        "gender": "unknown",
+        "height_cm": 166,
+        "weight_kg": 54,
+        "latest_score": 79,
+        "latest_grade": "B"
+      }
+    ]
+  },
+  {
+    "class_id": "class-8-4",
+    "students": [
+      {
+        "id": "student-b007",
+        "student_no": "B007",
+        "name": "学生 B007",
+        "gender": "unknown",
+        "height_cm": 170,
+        "weight_kg": 58,
+        "latest_score": 81,
+        "latest_grade": "B"
+      },
+      {
+        "id": "student-b021",
+        "student_no": "B021",
+        "name": "学生 B021",
+        "gender": "unknown",
+        "height_cm": 162,
+        "weight_kg": 49,
+        "latest_score": 88,
+        "latest_grade": "A"
+      }
+    ]
+  },
+  {
+    "class_id": "class-7-2",
+    "students": [
+      {
+        "id": "student-c012",
+        "student_no": "C012",
+        "name": "学生 C012",
+        "gender": "unknown",
+        "height_cm": 158,
+        "weight_kg": 47,
+        "latest_score": 73,
+        "latest_grade": "B"
+      },
+      {
+        "id": "student-c029",
+        "student_no": "C029",
+        "name": "学生 C029",
+        "gender": "unknown",
+        "height_cm": 160,
+        "weight_kg": 50,
+        "latest_score": 64,
+        "latest_grade": "C"
+      }
+    ]
+  }
+]
