@@ -16,6 +16,7 @@
 campus-sports-assessment/
   apps/
     api/              # FastAPI 后端
+      models/         # MediaPipe PoseLandmarker 模型文件
     web/              # Vue 3 教师后台
   docs/               # 从 campus-sports-planning 同步的规划文档
   storage/
@@ -40,7 +41,17 @@ campus-sports-assessment/
 4. 前端必须保持教师后台风格。
 5. MediaPipe 输出用于 2D 骨架、阶段识别和指标曲线。
 
+## MediaPipe 说明
+
+项目后端依赖 `mediapipe==0.10.35`，见 `apps/api/requirements.txt`。
+姿态模型文件已放在：
+
+```text
+apps/api/models/pose_landmarker_lite.task
+```
+
+后端默认优先读取该模型文件；如果本地存在同级目录 `mediapipe-0.10.35/models/pose_landmarker_lite.task`，也保留兼容读取能力。仓库没有上传完整 `mediapipe-0.10.35` 源码树，因为它是第三方依赖和本地构建环境，体积较大，实际运行只需要 pip 依赖和上述 `.task` 模型文件。
+
 ## 启动方式
 
 后端和前端的具体启动命令由对应模块提供。集成完成后会补充为一键启动说明。
-

@@ -98,7 +98,16 @@ def default_mediapipe_root() -> Path | None:
     return root / "mediapipe-0.10.35" if root else None
 
 
+def default_project_model_path() -> Path | None:
+    backend_root = Path(__file__).resolve().parents[2]
+    model_path = backend_root / "models" / "pose_landmarker_lite.task"
+    return model_path if model_path.exists() else None
+
+
 def default_model_path() -> Path | None:
+    project_model_path = default_project_model_path()
+    if project_model_path:
+        return project_model_path
     root = default_mediapipe_root()
     return root / "models" / "pose_landmarker_lite.task" if root else None
 
@@ -208,7 +217,8 @@ class PoseLandmarkerVideoExtractor:
         model_path = Path(self.config.model_path or default_model_path() or "")
         if not model_path.exists():
             raise MediaPipePoseError(
-                f"Pose model file not found: {model_path}. Expected pose_landmarker_lite.task."
+                "Pose model file not found. Expected apps/api/models/pose_landmarker_lite.task "
+                f"or a configured model_path. Resolved path: {model_path}."
             )
 
         mediapipe_root = Path(self.config.mediapipe_root) if self.config.mediapipe_root else default_mediapipe_root()

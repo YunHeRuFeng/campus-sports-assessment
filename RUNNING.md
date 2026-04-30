@@ -73,14 +73,22 @@ http://127.0.0.1:5174
 
 ## MediaPipe 资源
 
-当前 MediaPipe 资源目录：
+后端依赖已固定为：
 
-```text
-C:\Users\Administrator\Desktop\项目2\mediapipe-0.10.35
+```powershell
+.\.venv\Scripts\python.exe -m pip install mediapipe==0.10.35
 ```
 
-模型：
+项目内置姿态模型：
+
+```text
+apps/api/models/pose_landmarker_lite.task
+```
+
+后端会优先读取该模型文件。为了兼容本机开发环境，也支持旁路读取：
 
 ```text
 C:\Users\Administrator\Desktop\项目2\mediapipe-0.10.35\models\pose_landmarker_lite.task
 ```
+
+不需要把完整 `mediapipe-0.10.35` 源码树放进本项目仓库。
